@@ -34,3 +34,9 @@ inviter des gens à s'inscrire, à la main et automatique
 que des contacts 1er degré de linkedin, faire inviter par inscrit, speaker, partenaire collegue d'appairage
 
 -->  descendre dans la liste des contact pour tout chargé PUIS cliquer sur TOUS
+
+nb de post pour la promotion d'un evt :
+ -mettre l'evt dans "ma selection"
+ -republier ancien post d'annonce sans avis
+ -partage -> copier le lien, nouveau post, texte d'accroche, retirer preview, ajouter image
+
