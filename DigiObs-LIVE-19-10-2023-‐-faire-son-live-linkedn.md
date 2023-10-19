@@ -45,3 +45,23 @@ nb de post pour la promotion d'un evt :
 ->
 Restream -> edit destination -> edit -> choisir l'evt -> create event -> SAVE
 aller chercher l'evt dans studio -> recupere l'evt, choisir destination etc
+
+
+---- engagement des auditeurs
+-plusieurs personnes échangent, tour à tour, avec un maitre de ceremonie qui interagit avec les auditeurs
+-max 9 personnes
+-ne pas montrer les gens sans caméra
+-avoir un fil conducteur
+
+découpage en séquences, géré par MC
+prend un MC qui prend les bonne questions, ne parle pas, pas forcement expert sur le sujet
+format 1h ideal
+
+techno matérielle
+- bon pc avec bonne connexion
+- deux écrans
+- bon micro / bonne webcam filaire
+- bonne lumière
+- bonne posture, se cadrer comme il faut, pas en bas
+
+se lancer dans les lives
