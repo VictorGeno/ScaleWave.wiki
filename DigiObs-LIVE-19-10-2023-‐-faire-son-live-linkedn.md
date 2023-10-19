@@ -40,3 +40,8 @@ nb de post pour la promotion d'un evt :
  -republier ancien post d'annonce sans avis
  -partage -> copier le lien, nouveau post, texte d'accroche, retirer preview, ajouter image
 
+
+---creation de l'evt sur linkedin avant Restream: possibilité de créer ## **un formulaire d'inscription,** forcer la prise de données
+->
+Restream -> edit destination -> edit -> choisir l'evt -> create event -> SAVE
+aller chercher l'evt dans studio -> recupere l'evt, choisir destination etc
