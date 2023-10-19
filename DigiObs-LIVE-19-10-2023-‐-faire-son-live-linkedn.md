@@ -11,7 +11,7 @@ Loic Simon
 
 webinaire, les participant ne se voient pas, objectif vente
 
-relation client live lien avec la communauté, questions reponses, mensuellement
+relation client live lien avec la communauté, questions réponses, mensuellement
 
 LIVE linkedin
 -s’intéresser au participants, un maitre de cérémonie qui fait participer les gens du tchat, éviter tunnel de discussion a deux etc
@@ -19,4 +19,18 @@ LIVE linkedin
 Outil : Restream -> linkedin, youtube, twitch..
 20 euros/mois - 9 euros / mois
 
+récupération des questions des différentes sources, youtube, linkedin, etc, tout centralisé sur ReStream
+-création de l’événement -> sur toutes les plateformes choisies
 
+créer événement 15j avant ou autre (appairage 7 jours avant max)
+
+promotion de l'evt:
+pas de republication, creer nouveau post avec le lien vers l'evt
+écrire un bon texte de post en début, tagger des gens
+retirer la prévisualisation
+ajouter une image
+
+inviter des gens à s'inscrire, à la main et automatique
+que des contacts 1er degré de linkedin, faire inviter par inscrit, speaker, partenaire collegue d'appairage
+
+-->  descendre dans la liste des contact pour tout chargé PUIS cliquer sur TOUS
