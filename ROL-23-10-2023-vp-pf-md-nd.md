@@ -7,10 +7,18 @@ organiser réunion jean michel pedro
 retour Dangeard:
 
 - rationaliser les produits / les cibles
+Chiffre d'affaire des exploitations
 
-complément culture , mildiou, flavescence, court noué ,esca et maladies du bois
+
+complément culture : 
+mildiou, flavescence, court noué ,esca et maladies du bois
 accompagnement culture
 variation climatique sécheresse gel
 pilotage distance
+
+financer la prospection? rentabilité, efficacité
+
+
+
 
 
