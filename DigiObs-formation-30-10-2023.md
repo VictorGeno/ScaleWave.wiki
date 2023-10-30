@@ -77,3 +77,5 @@ campagne mailing CRM :
 - remplacer sendingBlue? HubSpot ? recuperation contact et info commercials, construction du pipe de vente, connaissance du prospect, formulaires - 
 - recupération, creation auto des fiches contacts avec infos
 - hubspot ne remplace pas EBP
+remplace typeform
+-> faciliter et optimiser le typeform
