@@ -67,3 +67,13 @@ Proposition de répartition
 * 60% complément alternatif aux phyto
 * 20% musique
 * 20% scientifique
+
+
+proposition:
+- faire des formats gabarit des trames pour le site et  la com sur les réseaux (FB insta, puis Linkedin), sur le temps des ateliers (2 séances)
+- former Niina pour l'utilisation de Divi, site builder
+
+campagne mailing CRM :
+- remplacer sendingBlue? HubSpot ? recuperation contact et info commercials, construction du pipe de vente, connaissance du prospect, formulaires - 
+- recupération, creation auto des fiches contacts avec infos
+- hubspot ne remplace pas EBP
