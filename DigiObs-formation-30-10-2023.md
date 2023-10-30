@@ -35,4 +35,30 @@ rassurer les internautes
 donner une image moins complexe et plus sympa
 clarté et crédibilité
 
+propals moodboard:
+1) scientifique / musique /agriculteur a part égales
+2) minimiser coté scientifique musical, mise en avant agriculture, alternative aux traitements
+atmosphere plus attractive
+
+2) plus orienté agriculture, plus humain, plus incarné, sortir du R&D, plutôt terrain, plus ancré, direction à suivre pour le développement commercial
+mettre le plus en avant, être identifié, 
+
+retour positif, sujet passionnant, pas de doute ou de remise en question de la viabilité du sujet et de sa crédibilité
+
+bien mettre les infos cruciales en avant
+
+mettre en avant les témoignages, citation précises sur le site, aspect humain
+rassurance
+
+
+outils privilégiés:
+-facebook : exemple: incarner a travers l'humain visuellement, texte philosophie de l'entreprise
+-linkedIN : exemple : 1) commercial, preuves, lien vers replay france3 / 2) positionner le coté pionnier avant-gardiste de l’équipe
+-Instagram : exemple : plus poétique artistique philosophique harmonie
+
+--rendre le site plus digeste, plus attrayant
+--mettre les infos mieux en avant
+
+linkedIn peut frequenté par les agriculteurs
+facebook / instagram a privilégier
 
