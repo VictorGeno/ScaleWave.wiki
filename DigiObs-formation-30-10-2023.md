@@ -79,3 +79,14 @@ campagne mailing CRM :
 - hubspot ne remplace pas EBP
 remplace typeform
 -> faciliter et optimiser le typeform
+
+envoyer exemple de mailing
+
+------------------
+
+socle de sens de l'entreprise : Quel est notre mission?
+- vision : le vivant est structuré musicalement
+- mission : optimiser vos cultures en limitant les intrants
+- promesse : 50% a 90% de maladie en moins
+- valeurs :
+- style :
