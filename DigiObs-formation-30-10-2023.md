@@ -51,14 +51,19 @@ mettre en avant les témoignages, citation précises sur le site, aspect humain
 rassurance
 
 
-outils privilégiés:
--facebook : exemple: incarner a travers l'humain visuellement, texte philosophie de l'entreprise
--linkedIN : exemple : 1) commercial, preuves, lien vers replay france3 / 2) positionner le coté pionnier avant-gardiste de l’équipe
--Instagram : exemple : plus poétique artistique philosophique harmonie
+outils privilégiés :
+- facebook : exemple: incarner a travers l'humain visuellement, texte philosophie de l'entreprise
+- linkedIN : exemple : 1) commercial, preuves, lien vers replay france3 / 2) positionner le coté pionnier avant-gardiste de l’équipe
+- Instagram : exemple : plus poétique artistique philosophique harmonie
 
---rendre le site plus digeste, plus attrayant
---mettre les infos mieux en avant
+- rendre le site plus digeste, plus attrayant
+- mettre les infos mieux en avant
 
 linkedIn peut frequenté par les agriculteurs
 facebook / instagram a privilégier
 
+
+Proposition de répartition
+* 60% complément alternatif aux phyto
+* 20% musique
+* 20% scientifique
