@@ -90,3 +90,6 @@ socle de sens de l'entreprise : Quel est notre mission?
 - promesse : 50% a 90% de maladie en moins
 - valeurs :
 - style :
+
+Proposition de slogan:
+- "Le Complément Indispensable pour la Santé de Vos Cultures, Sans Intrants."
