@@ -1,6 +1,7 @@
 benoit martin
 pedro ferrandiz
 niina duhamel
+victor prévost
 
 
 referencement naturel
@@ -44,8 +45,13 @@ en meme temps sur la page d'accueil
 - maladies de la vigne, 72eme, a  ameliorer, aller chercher le top 10
 une page "les maladies de la vigne" qui regroupe les autres maladies, pédagogie autour des maladies de la vigne
 faire un suivi de page en page sur le site, outil pour faire un fil conducteur
-page existante à developper
-faire des pages avec detail de chaque maladie, avec a la fin les resultats avec genodique
+- dans le SEO de word press
+- avoir des cercles verte de referencement
+ne pas changer les urls
+page existante à développer
+
+
+faire des pages avec detail de chaque maladie, avec a la fin les résultats avec genodique
 s'inspirer de la page de vignevin-occitanie.com IFV
 - conclure sur les apports de la genodique
 - deux trois liens externes
