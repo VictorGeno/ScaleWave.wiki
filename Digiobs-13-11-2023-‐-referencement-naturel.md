@@ -45,8 +45,9 @@ en meme temps sur la page d'accueil
 - maladies de la vigne, 72eme, a  ameliorer, aller chercher le top 10
 une page "les maladies de la vigne" qui regroupe les autres maladies, pédagogie autour des maladies de la vigne
 faire un suivi de page en page sur le site, outil pour faire un fil conducteur
-- dans le SEO de word press
+- dans le SEO de word press / SEOyoast
 - avoir des cercles verte de referencement
+plan du site google site map SEOPress (breadcrumb) fil d'arianne 
 ne pas changer les urls
 page existante à développer
 
@@ -73,6 +74,8 @@ pédagogie et information
 
 
 achat mot clef "esca vigne"
+devenir autorité sur le sujet
+
 
 
 
